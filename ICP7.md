@@ -21,3 +21,5 @@ In class, we further work on the tokenization, pos-tagging, entity extraction, b
 
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
