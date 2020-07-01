@@ -16,10 +16,14 @@ In class, we further work on the tokenization, pos-tagging, entity extraction, b
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/4.PNG)
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
 
-2. Extract the following web URL text using BeautifulSouphttps://en.wikipedia.org/wiki/Google
-3. Save it in input.txt
+**2. Extract the following web URL text using BeautifulSouphttps://en.wikipedia.org/wiki/Google**
+**3. Save it in input.txt**
 
-![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/2.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/5.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/6.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/7.PNG)
+
+**4. ICP Code with brief explanation should be pushed to GitHub. Submit GitHub link through the Feedback Form: https://docs.google.com/forms/d/e/1FAIpQLSdmJkDgBMxr4qv73c9y5k1jtky44-sMmOI1v1jFtNEbUJ6H9A/viewform**
+
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/8.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/9.PNG)
