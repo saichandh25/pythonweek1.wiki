@@ -26,4 +26,4 @@ In class, we further work on the tokenization, pos-tagging, entity extraction, b
 **4. ICP Code with brief explanation should be pushed to GitHub. Submit GitHub link through the Feedback Form: https://docs.google.com/forms/d/e/1FAIpQLSdmJkDgBMxr4qv73c9y5k1jtky44-sMmOI1v1jFtNEbUJ6H9A/viewform**
 
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/8.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/9.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/9.png)
