@@ -11,6 +11,10 @@ https://umkc.box.com/s/8vygyn9iqj8ut6k8vn434jmpfoldde20
 In class, we further work on the tokenization, pos-tagging, entity extraction, bigram, and trigram. For all the exercises import the right module from NLTK. You need to go through the slides to find them.
 1. Change the classifier in the given code toa.  SVM and see how accuracy changes. change the TF-IDF vectorizer to use bigram and see how the accuracy changes    TfidfVectorizer(ngram_range=(1,2))c. Setargument stop_words='english'and see how accuracy changes
 
+imported all the required libraries and trained the data using TF-vectorization
+using navies Bayes trained and calculate the accuracy score and similar with svc. compared them
+
+
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/1.PNG)
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/3.PNG)
 ![](https://github.com/saichandh25/pythonweek1/blob/master/ICP7/Documentation/4.PNG)
