@@ -17,6 +17,9 @@ Before that, we will introduce some of the applications of the Deep Learning in 
 3.Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).fromsklearn.preprocessing importStandardScalersc =StandardScaler()Breast Cancerdataset is designated to predict if a patient has Malignant (M) or Benign = Bcancer
 
 ![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/1.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/1.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/1.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/1.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/2.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/3.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/4.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/5.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/6.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP1/Documentation/7.PNG)
