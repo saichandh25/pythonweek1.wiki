@@ -51,4 +51,13 @@ Problem-3: Visualize Loss and Accuracy using the history object
 In this mission, all the necessary libraries were initially imported from keras and 10 datasets were loaded which contains 60,000 images of a similar size as 32323. Normalized the data to convert the output element into binary with one hot encoding. Structure with convolutionary layers must pause and make sure that our model doesn't overfit, preceded by max pooling and flattening and completely linked network. Compile our model now and add info. Test the consistency of the loss and consistency of the plots so that after adding more layers, we can compare results.With the inclusion of more layers and the accuracy measurement, we find that the score is down from 59.57% to 51.34%.I saved prepared model and loaded saved model and predicted images before I predicted test data images. The pictures and their real names are projected below and it checks whether the prediction was correctly predicted. The algorithm to simulate functions below.
 
 ![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/1.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/1.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/2.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/3.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/4.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/5.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/6.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/7.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/8.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/9.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/10.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP4/document/11.PNG)
