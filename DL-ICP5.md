@@ -15,4 +15,10 @@ In class programming:1.Save the model and use the saved model to predict on new 
 3.Apply the code on spamdata set availablein thesourcecode (text classification on the spam.csvdata set)
 
 ![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/1.PNG)
-![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/1.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/2.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/3.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/4.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/5.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/6.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/7.PNG)
+![](https://github.com/saichandh25/pythonweek1/blob/master/DL-ICP5/Document/8.PNG)
