@@ -1,4 +1,4 @@
-**DL_ICP6**
+
 **In this class we have dealt with Autoencoders in unsupervised learning,Types of regularized autoencoders, Different kinds of noises etc. along with use case on Simple autoencoder-Reconstructing the existing image, which will contain most important features of the image using fashion_MNIST dataset and Stacked autoencoder which is Denoising autoencoder.**
 
 problem-1:We also added hidden levels on both coded and decoded layers to the existing Autoencoded network in this phase. This shows the loss and accuracy change for a minute. This is done by importing all necessary libraries together with encoding the input layer and by reconstruction of the layer, which is deliberately decoded and modeling input into the reconstructed layer. The preparation of the data is complete and our data is incorporated into the model.
